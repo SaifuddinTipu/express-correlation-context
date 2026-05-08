@@ -1,0 +1,56 @@
+{
+  "name": "express-correlation-context",
+  "version": "1.0.0",
+  "description": "Express middleware for automatic correlation ID propagation and request context via AsyncLocalStorage. Access request metadata anywhere in the call stack without passing req around.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "test:cov": "jest --coverage",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run test && npm run build"
+  },
+  "keywords": [
+    "express",
+    "correlation-id",
+    "request-context",
+    "async-local-storage",
+    "middleware",
+    "tracing",
+    "request-id",
+    "context-propagation",
+    "nodejs"
+  ],
+  "author": "Saifuddin Tipu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SaifuddinTipu/express-correlation-context.git"
+  },
+  "homepage": "https://github.com/SaifuddinTipu/express-correlation-context#readme",
+  "bugs": {
+    "url": "https://github.com/SaifuddinTipu/express-correlation-context/issues"
+  },
+  "peerDependencies": {
+    "express": ">=4.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/jest": "^29.5.12",
+    "@types/supertest": "^6.0.2",
+    "@types/uuid": "^9.0.8",
+    "express": "^4.18.3",
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0",
+    "ts-jest": "^29.1.4",
+    "typescript": "^5.4.5",
+    "uuid": "^9.0.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
