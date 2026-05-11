@@ -7,4 +7,5 @@ module.exports = {
   coverageThreshold: {
     global: { lines: 90 },
   },
+  forceExit: true,
 };
